@@ -1,0 +1,28 @@
+[
+  {
+    "test_id": "math_basic",
+    "title": "Matematika — Boshlang'ich",
+    "questions": [
+      {
+        "id": 1,
+        "text": "2 + 2 = ?",
+        "options": [
+          "3",
+          "4",
+          "5"
+        ],
+        "answer": 1
+      },
+      {
+        "id": 2,
+        "text": "5 * 3 = ?",
+        "options": [
+          "8",
+          "15",
+          "20"
+        ],
+        "answer": 1
+      }
+    ]
+  }
+]
